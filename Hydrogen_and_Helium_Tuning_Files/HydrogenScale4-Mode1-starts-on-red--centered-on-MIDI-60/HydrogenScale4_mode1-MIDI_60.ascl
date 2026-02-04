@@ -1,0 +1,19 @@
+! Chord 135_100 151_100 160_100 165_100 2_1.ascl
+! Created using Scale Workshop 2.5.7
+!
+Chord 135/100 151/100 160/100 165/100 2/1
+!
+! default tuning: degree 0 = 440.00000000 Hz
+!
+5
+!
+27/20 ! 27/20
+151/100 ! 151/100
+8/5 ! 8/5
+33/20 ! 33/20
+2/1 ! 2/1
+!
+! @ABL NOTE_NAMES "2/1" "27/20" "151/100" "8/5" "33/20"
+! @ABL REFERENCE_PITCH 4 0 440.00000000
+! @ABL SOURCE Scale Workshop / Xenharmonic developers
+! @ABL LINK https://sevish.com/scaleworkshop/?n=Chord%20135%2F100%20151%2F100%20160%2F100%20165%2F100%202%2F1&l=rFk_47F2s_8F5_xFk_2F1&m=1o&version=2.5.7

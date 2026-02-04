@@ -1,0 +1,21 @@
+! Chord 0. 97.5 319.2 393.2 693.2 805.2 1033.7 1200..ascl
+! Created using Scale Workshop 2.5.7
+!
+Chord 0. 97.5 319.2 393.2 693.2 805.2 1033.7 1200.
+!
+! default tuning: degree 0 = 440.00000000 Hz
+!
+7
+!
+97.50000000 ! 97.5
+319.20000000 ! 319.2
+393.20000000 ! 393.2
+693.20000000 ! 693.2
+805.20000000 ! 805.2
+1033.70000000 ! 1033.7
+1200.00000000 ! 1200.
+!
+! @ABL NOTE_NAMES "1200." "97.5" "319.2" "393.2" "693.2" "805.2" "1033.7"
+! @ABL REFERENCE_PITCH 4 0 440.00000000
+! @ABL SOURCE Scale Workshop / Xenharmonic developers
+! @ABL LINK https://sevish.com/scaleworkshop/?n=Chord%200.%2097.5%20319.2%20393.2%20693.2%20805.2%201033.7%201200.&l=2p.5_8v.2_ax.2_j9.2_md.2_sp.7_xc.&m=1d&version=2.5.7
